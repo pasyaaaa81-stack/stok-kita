@@ -1,7 +1,4 @@
-
 <?php
-declare(strict_types=1);
-
 require_once __DIR__ . '/../includes/auth_check.php';
 require_once __DIR__ . '/../config/database.php';
 
@@ -29,11 +26,13 @@ if ($code === '') {
 
 try {
     $uid = current_user_id();
+    $baseUrl = app_base_url();
 
     $stmt = $pdo->prepare(
-        'SELECT id, kode_barang, nama_barang, satuan, stok, stok_minimum, deskripsi
-         FROM products
-         WHERE user_id = ? AND kode_barang = ?
+        'SELECT p.*, c.nama_kategori
+         FROM products p
+         LEFT JOIN categories c ON c.id = p.category_id AND c.user_id = p.user_id
+         WHERE p.user_id = ? AND p.kode_barang = ?
          LIMIT 1'
     );
 
@@ -44,9 +43,19 @@ try {
         http_response_code(404);
         echo json_encode([
             'success' => false,
-            'message' => 'Produk dengan kode tersebut tidak ditemukan.'
+            'message' => 'Produk dengan kode "' . $code . '" tidak ditemukan di katalog Anda.'
         ]);
         exit;
+    }
+
+    $statusInfo = stock_status_info((int)$product['stok'], (int)$product['stok_minimum']);
+    $product['status_key'] = $statusInfo['key'];
+    $product['status_label'] = $statusInfo['label'];
+    $product['status_badge'] = $statusInfo['badge'];
+    $product['thumbnail_url'] = product_thumbnail_url($product, $baseUrl);
+    $product['fallback_url'] = product_fallback_url($baseUrl);
+    if (isset($product['harga']) && $product['harga'] !== null) {
+        $product['harga_formatted'] = rupiah((float)$product['harga']);
     }
 
     echo json_encode([
@@ -54,7 +63,6 @@ try {
         'message' => 'Produk berhasil ditemukan.',
         'product' => $product
     ]);
-
 } catch (Throwable $e) {
     http_response_code(500);
     echo json_encode([

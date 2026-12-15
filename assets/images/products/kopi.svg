@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="240" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5f8fc"/>
+      <stop offset="1" stop-color="#e8eff9"/>
+    </linearGradient>
+    <linearGradient id="pouch" x1="66" y1="42" x2="174" y2="202" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5a3423"/>
+      <stop offset="0.55" stop-color="#3f2215"/>
+      <stop offset="1" stop-color="#2a150c"/>
+    </linearGradient>
+    <linearGradient id="label" x1="82" y1="88" x2="158" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f7ebd9"/>
+      <stop offset="1" stop-color="#ead3b3"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="24" fill="url(#bg)"/>
+  <ellipse cx="120" cy="204" rx="58" ry="10" fill="#1e293b" fill-opacity="0.12"/>
+  <path d="M74 44H166L174 62V190C174 196.6 168.6 202 162 202H78C71.4 202 66 196.6 66 190V62L74 44Z" fill="url(#pouch)"/>
+  <rect x="74" y="44" width="92" height="12" rx="3" fill="#4e2c1d"/>
+  <path d="M74 58H166" stroke="#8c5a3c" stroke-width="2" stroke-opacity="0.45"/>
+  <rect x="82" y="84" width="76" height="72" rx="12" fill="url(#label)"/>
+  <ellipse cx="120" cy="116" rx="18" ry="13" fill="#4a2818"/>
+  <path d="M110 112C116 116 124 116 130 120" stroke="#e9cfa8" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="98" y="138" width="44" height="6" rx="3" fill="#6f422b" fill-opacity="0.65"/>
+  <rect x="105" y="147" width="30" height="4" rx="2" fill="#8b5a3f" fill-opacity="0.45"/>
+  <path d="M80 68C80 68 88 128 84 188" stroke="#ffffff" stroke-opacity="0.12" stroke-width="5" stroke-linecap="round"/>
+</svg>
