@@ -805,7 +805,7 @@ textarea {
     font-weight: 600;
 }
 
-.stat-card > strong {
+.stat-card>strong {
     display: block;
     font-size: 29px;
     font-weight: 800;
@@ -814,7 +814,7 @@ textarea {
     margin: 12px 0 4px;
 }
 
-.stat-card > small {
+.stat-card>small {
     color: var(--muted);
     font-size: 11.5px;
 }
@@ -967,9 +967,17 @@ textarea {
     flex-shrink: 0;
 }
 
-.dot.safe { background: #10b981; }
-.dot.low { background: #f59e0b; }
-.dot.empty { background: #ef4444; }
+.dot.safe {
+    background: #10b981;
+}
+
+.dot.low {
+    background: #f59e0b;
+}
+
+.dot.empty {
+    background: #ef4444;
+}
 
 .condition-val {
     text-align: right;
@@ -1189,7 +1197,7 @@ td b {
     gap: 16px;
 }
 
-.quick-actions > a {
+.quick-actions>a {
     background: #ffffff;
     border: 1px solid var(--line);
     border-radius: var(--radius-md);
@@ -1201,13 +1209,13 @@ td b {
     transition: all 0.18s ease;
 }
 
-.quick-actions > a:hover {
+.quick-actions>a:hover {
     border-color: #bfd4fc;
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
 }
 
-.quick-actions > a > span:nth-child(2) {
+.quick-actions>a>span:nth-child(2) {
     flex: 1;
 }
 
@@ -1224,7 +1232,7 @@ td b {
     margin-top: 2px;
 }
 
-.quick-actions > a > svg {
+.quick-actions>a>svg {
     width: 16px;
     color: #94a3b8;
 }
@@ -1258,12 +1266,12 @@ td b {
 }
 
 .empty-state-icon svg,
-.empty-state > svg {
+.empty-state>svg {
     width: 28px;
     height: 28px;
 }
 
-.empty-state > svg {
+.empty-state>svg {
     color: #8aa8d8;
 }
 
@@ -1859,17 +1867,21 @@ td b {
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
     .dashboard-grid,
     .scanner-grid,
     .tx-layout {
         grid-template-columns: 1fr;
     }
+
     .quick-actions {
         grid-template-columns: 1fr 1fr;
     }
+
     .content {
         padding: 24px;
     }
+
     .topbar {
         padding: 0 24px;
     }
@@ -1879,12 +1891,15 @@ td b {
     .auth-shell {
         grid-template-columns: 1fr;
     }
+
     .auth-brand {
         display: none;
     }
+
     .auth-panel {
         padding: 26px 18px;
     }
+
     .mobile-brand {
         display: flex;
         align-items: center;
@@ -1893,17 +1908,21 @@ td b {
         color: var(--navy);
         font-size: 17px;
     }
+
     .mobile-brand .brand-mark {
         width: 34px;
         height: 34px;
     }
+
     .sidebar {
         transform: translateX(-100%);
         box-shadow: 10px 0 30px rgba(16, 42, 77, 0.14);
     }
+
     .sidebar.show {
         transform: translateX(0);
     }
+
     .sidebar-backdrop.show {
         display: block;
         position: fixed;
@@ -1911,9 +1930,11 @@ td b {
         background: rgba(15, 39, 68, 0.35);
         z-index: 25;
     }
+
     .main-area {
         margin-left: 0;
     }
+
     .mobile-menu {
         display: grid;
         place-items: center;
@@ -1924,32 +1945,40 @@ td b {
         padding: 6px;
         cursor: pointer;
     }
+
     .mobile-menu svg {
         width: 20px;
         height: 20px;
     }
+
     .topbar {
         height: 66px;
         padding: 0 16px;
         justify-content: flex-start;
     }
+
     .top-user {
         margin-left: auto;
     }
+
     .top-user-name {
         display: none;
     }
+
     .content {
         padding: 18px 14px;
     }
+
     .app-footer {
         padding: 14px 16px;
     }
+
     .welcome-row,
     .page-actions {
         align-items: flex-start;
         flex-direction: column;
     }
+
     .stats-grid,
     .summary-grid-3,
     .condition-legend,
@@ -1959,22 +1988,56 @@ td b {
     .scan-meta-grid {
         grid-template-columns: 1fr;
     }
+
     .data-form label.full {
         grid-column: auto;
     }
+
     .profile-banner {
         flex-direction: column;
         align-items: flex-start;
     }
+
     .search-box {
         max-width: none;
         min-width: 100%;
     }
+
     .toolbar select {
         flex: 1;
     }
+
     .stock-alert-header,
     .stock-alert-item {
         flex-wrap: wrap;
     }
+}
+
+/* Logo Stok Kita */
+.brand-logo {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+.auth-brand .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.mobile-brand .brand-logo {
+    width: 44px;
+    height: 44px;
+}
+
+/* Logo pada sidebar aplikasi */
+.side-brand .brand-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
 }

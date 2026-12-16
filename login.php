@@ -16,8 +16,10 @@ $message = get_flash();
 <div class="auth-shell">
     <section class="auth-brand">
         <a class="brand" href="index.php">
-            <span class="brand-mark">SK</span>
-            <span>STOK <b>KITA</b></span>
+           <img src="assets/images/logo-stok-kita.png"
+                alt="Logo Stok Kita"
+                class="brand-logo">
+           <span>STOK <b>KITA</b></span>
         </a>
         <div class="brand-copy">
             <span class="eyebrow">INVENTORY MANAGEMENT</span>
@@ -35,8 +37,10 @@ $message = get_flash();
     <section class="auth-panel">
         <div class="auth-card">
             <div class="mobile-brand">
-                <span class="brand-mark">SK</span>
-                <span>STOK <b>KITA</b></span>
+                 <img src="assets/images/logo-stok-kita.png"
+                      alt="Logo Stok Kita"
+                      class="brand-logo">
+                 <span>STOK <b>KITA</b></span>
             </div>
             <div class="auth-heading">
                 <span class="eyebrow">SELAMAT DATANG KEMBALI</span>

@@ -23,8 +23,12 @@ $userInitial = strtoupper(mb_substr((string)($_SESSION['nama_lengkap'] ?? 'U'), 
 <div class="app-layout">
     <aside class="sidebar" id="sidebar">
         <a class="brand side-brand" href="<?= e($baseUrl) ?>dashboard.php">
-            <span class="brand-mark">SK</span>
-            <span>STOK <b>KITA</b></span>
+           <img
+               src="<?= e($baseUrl) ?>assets/images/logo-stok-kita.png"
+               alt="Logo Stok Kita"
+               class="brand-logo"
+           >
+           <span>STOK <b>KITA</b></span>
         </a>
 
         <div class="side-caption">MENU UTAMA</div>
